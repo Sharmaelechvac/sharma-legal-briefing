@@ -184,6 +184,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-11-29-20261129-0500/report.md",
         "biggest": "The thinnest Saturday of the run \u2014 only one item dated Sat Nov 28 itself was confirmed (a small California Chapter 11): the government takes the construction-site ICE-raids fight to the Eleventh Circuit in Garcia Venegas v. Homan (notice Wed Nov 19, announced Mon Nov 23) \u2014 plus FCC Chair Carr's vow to 'continue' against ABC (Fri Nov 27), Florida's Loving v. Gusar Chapter 727 insurance-proceeds ruling (Wed Nov 25), and DOJ's Pines Care asthma-trial fraud convictions (announced Mon Nov 23).",
     },
+    {
+        "date": "2026-11-30",
+        "weekday": "Monday",
+        "label": "Monday, November 30, 2026",
+        "window": "Sun Nov 29 \u2013 Mon Nov 30, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-11-30-20261130-0500/report.md",
+        "biggest": "A thin Sunday: the only Florida item dated Sun Nov 29 itself confirmed is a Subchapter V Chapter 11 filing by West Palm Beach architectural and engineering firm Radise International, LC (S.D. Fla., Case No. 26-25798) \u2014 plus Montana's warrantless-arrest injunction and Florida's Fourth DCA settlement-authority ruling in Eutsey (both Wed Nov 25), and two Supreme Court rulings from May 26, 2026 recirculated Sunday night as new.",
+    },
 ]
 
 
