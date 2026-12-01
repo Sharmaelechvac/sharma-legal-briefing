@@ -192,6 +192,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-11-30-20261130-0500/report.md",
         "biggest": "A thin Sunday: the only Florida item dated Sun Nov 29 itself confirmed is a Subchapter V Chapter 11 filing by West Palm Beach architectural and engineering firm Radise International, LC (S.D. Fla., Case No. 26-25798) \u2014 plus Montana's warrantless-arrest injunction and Florida's Fourth DCA settlement-authority ruling in Eutsey (both Wed Nov 25), and two Supreme Court rulings from May 26, 2026 recirculated Sunday night as new.",
     },
+    {
+        "date": "2026-12-01",
+        "weekday": "Tuesday",
+        "label": "Tuesday, December 1, 2026",
+        "window": "Mon Nov 30 \u2013 Tue Dec 1, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-01-20261201-0500/report.md",
+        "biggest": "A federal judge stays Fort Hood shooter Nidal Hasan's Dec 3 firing-squad execution on Mon Nov 30 and DOJ appeals to the Tenth Circuit the same evening \u2014 plus both scheduled Supreme Court arguments (Crowther on Title IX employee suits; Wassily on terminated asylees), Florida's Sixth DCA quashing bail in Caruso, the $147.5M WWE/TKO settlement approval, and the Character.AI data-sale auction set for today, Dec 1 (with conflicting docket reports on its sale-hearing date).",
+    },
 ]
 
 
