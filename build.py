@@ -200,6 +200,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-01-20261201-0500/report.md",
         "biggest": "A federal judge stays Fort Hood shooter Nidal Hasan's Dec 3 firing-squad execution on Mon Nov 30 and DOJ appeals to the Tenth Circuit the same evening \u2014 plus both scheduled Supreme Court arguments (Crowther on Title IX employee suits; Wassily on terminated asylees), Florida's Sixth DCA quashing bail in Caruso, the $147.5M WWE/TKO settlement approval, and the Character.AI data-sale auction set for today, Dec 1 (with conflicting docket reports on its sale-hearing date).",
     },
+    {
+        "date": "2026-12-02",
+        "weekday": "Wednesday",
+        "label": "Wednesday, December 2, 2026",
+        "window": "Tue Dec 1 \u2013 Wed Dec 2, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-02-20261202-0500/report.md",
+        "biggest": "Congress completes passage of the BAAJA permitting overhaul \u2014 the House concurs 249\u2013176 on Tue Dec 1 and sends it to the President \u2014 plus Florida's record 21st execution of 2026 (Gonzalez, pronounced dead 11:13 PM after the Supreme Court declined to intervene), the divided Jouppi excessive-fines argument over a $95,000 plane seized over a passenger's beer, two Dec 1 immigration rulings against the administration (Nemer; Franklin County courthouse arrests), the Fed's final FedNow intermediary rule, and the Character.AI auction day passing with no winner notice filed (sale hearing now Dec 7\u20138).",
+    },
 ]
 
 
