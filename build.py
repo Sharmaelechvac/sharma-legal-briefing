@@ -208,6 +208,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-02-20261202-0500/report.md",
         "biggest": "Congress completes passage of the BAAJA permitting overhaul \u2014 the House concurs 249\u2013176 on Tue Dec 1 and sends it to the President \u2014 plus Florida's record 21st execution of 2026 (Gonzalez, pronounced dead 11:13 PM after the Supreme Court declined to intervene), the divided Jouppi excessive-fines argument over a $95,000 plane seized over a passenger's beer, two Dec 1 immigration rulings against the administration (Nemer; Franklin County courthouse arrests), the Fed's final FedNow intermediary rule, and the Character.AI auction day passing with no winner notice filed (sale hearing now Dec 7\u20138).",
     },
+    {
+        "date": "2026-12-03",
+        "weekday": "Thursday",
+        "label": "Thursday, December 3, 2026",
+        "window": "Wed Dec 2 \u2013 Thu Dec 3, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-03-20261203-0500/report.md",
+        "biggest": "The Tenth Circuit vacates the Hasan stay on Wed Dec 2 and Hasan files an emergency Supreme Court application the same night, with the Army moving the firing-squad execution to Sat Dec 5 \u2014 plus the Supreme Court's Khaya/Grant AR-15 argument (five justices skeptical of the bans), Florida AG Uthmeier's FDUTPA suit against six medical-marijuana groups, Character.AI's announced $24.7M sale to Smirks and Pangs with minors' data carved out, and the Bolton ERISA-exhaustion resolution.",
+    },
 ]
 
 
