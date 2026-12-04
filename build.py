@@ -216,6 +216,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-03-20261203-0500/report.md",
         "biggest": "The Tenth Circuit vacates the Hasan stay on Wed Dec 2 and Hasan files an emergency Supreme Court application the same night, with the Army moving the firing-squad execution to Sat Dec 5 \u2014 plus the Supreme Court's Khaya/Grant AR-15 argument (five justices skeptical of the bans), Florida AG Uthmeier's FDUTPA suit against six medical-marijuana groups, Character.AI's announced $24.7M sale to Smirks and Pangs with minors' data carved out, and the Bolton ERISA-exhaustion resolution.",
     },
+    {
+        "date": "2026-12-04",
+        "weekday": "Friday",
+        "label": "Friday, December 4, 2026",
+        "window": "Thu Dec 3 \u2013 Fri Dec 4, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-04-20261204-0500/report.md",
+        "biggest": "The President signs BAAJA into law on Thu Dec 3 (H.R. 2347) at the Interior Department \u2014 the permitting overhaul tracked since November is now law \u2014 plus the Hasan emergency application still pending with the government's response filed Dec 3 (execution Sat Dec 5), the NCPC's preliminary approval of the East Potomac golf-course redevelopment, the $13.75M AMPAM Parks Mechanical ESOP settlement approval, a Duval County injunction restoring University Christian to the football semifinals, and the Dec 2 Epstein estate $35M settlement approval (late-located).",
+    },
 ]
 
 
