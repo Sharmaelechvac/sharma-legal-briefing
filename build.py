@@ -224,6 +224,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-04-20261204-0500/report.md",
         "biggest": "The President signs BAAJA into law on Thu Dec 3 (H.R. 2347) at the Interior Department \u2014 the permitting overhaul tracked since November is now law \u2014 plus the Hasan emergency application still pending with the government's response filed Dec 3 (execution Sat Dec 5), the NCPC's preliminary approval of the East Potomac golf-course redevelopment, the $13.75M AMPAM Parks Mechanical ESOP settlement approval, a Duval County injunction restoring University Christian to the football semifinals, and the Dec 2 Epstein estate $35M settlement approval (late-located).",
     },
+    {
+        "date": "2026-12-05",
+        "weekday": "Saturday",
+        "label": "Saturday, December 5, 2026",
+        "window": "Fri Dec 4 \u2013 Sat Dec 5, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-05-20261205-0500/report.md",
+        "biggest": "The Supreme Court denies Hasan's emergency stay on Fri Dec 4 \u2014 the firing-squad execution stands for today, Sat Dec 5, 1:00 PM CT \u2014 plus the Abrams criminal-appeal grant, the Kennedy Center injunction dissolved, the refugee-detention policy vacated, the Section 232 solar price floors taking effect, Florida's Smith affirmance and rules opinions (Dec 3, confirmed), and Character.AI's sale hearing moved to Dec 14\u201315.",
+    },
 ]
 
 
