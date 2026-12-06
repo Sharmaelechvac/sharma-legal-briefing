@@ -232,6 +232,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-05-20261205-0500/report.md",
         "biggest": "The Supreme Court denies Hasan's emergency stay on Fri Dec 4 \u2014 the firing-squad execution stands for today, Sat Dec 5, 1:00 PM CT \u2014 plus the Abrams criminal-appeal grant, the Kennedy Center injunction dissolved, the refugee-detention policy vacated, the Section 232 solar price floors taking effect, Florida's Smith affirmance and rules opinions (Dec 3, confirmed), and Character.AI's sale hearing moved to Dec 14\u201315.",
     },
+    {
+        "date": "2026-12-06",
+        "weekday": "Sunday",
+        "label": "Sunday, December 6, 2026",
+        "window": "Sat Dec 5 \u2013 Sun Dec 6, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-06-20261206-0500/report.md",
+        "biggest": "The Army executes Nidal Hasan by firing squad on Sat Dec 5 \u2014 pronounced dead 1:17 PM CT at Fort Hood after Judge Mattivi, the Tenth Circuit and the Supreme Court (for the second time in two days) denied his last requests that morning \u2014 plus the Lemmon arch injunction located (Chutkan, issued Dec 3; DOJ appeal Dec 4), the John Wayne renaming executive order (signed Fri Dec 4, late-located), Florida's Diaz fees-for-fees and Cohen true-up rulings (Dec 2, widen), and the SEC/DOJ fraud actions (Freedom Holding; Galata FCA settlement; Manning bid-rigging plea).",
+    },
 ]
 
 
