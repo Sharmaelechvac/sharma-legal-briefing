@@ -240,6 +240,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-06-20261206-0500/report.md",
         "biggest": "The Army executes Nidal Hasan by firing squad on Sat Dec 5 \u2014 pronounced dead 1:17 PM CT at Fort Hood after Judge Mattivi, the Tenth Circuit and the Supreme Court (for the second time in two days) denied his last requests that morning \u2014 plus the Lemmon arch injunction located (Chutkan, issued Dec 3; DOJ appeal Dec 4), the John Wayne renaming executive order (signed Fri Dec 4, late-located), Florida's Diaz fees-for-fees and Cohen true-up rulings (Dec 2, widen), and the SEC/DOJ fraud actions (Freedom Holding; Galata FCA settlement; Manning bid-rigging plea).",
     },
+    {
+        "date": "2026-12-07",
+        "weekday": "Monday",
+        "label": "Monday, December 7, 2026",
+        "window": "Sun Dec 6 \u2013 Mon Dec 7, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-07-20261207-0500/report.md",
+        "biggest": "DOJ defends routing TikTok's $300M settlement payment to the President's D.C. projects fund on Sun Dec 6 \u2014 plus AG Blanche's Sunday statements that DOJ has no evidence Nvidia or Jensen Huang committed a crime, the confirmed expiry of the Isaias emergency and DBPR contractor relief on Sat Dec 5 (Sharma-direct: registered-contractor territory relief ended, permit carve-out preserved), the CFTC event-contracts rule confirmed from the CFTC's Dec 4 release with Judge Shelby's Dec 4 TRO denial, and FDACS's Dec 4 hemp stop-sale notice for Dec 11.",
+    },
 ]
 
 
