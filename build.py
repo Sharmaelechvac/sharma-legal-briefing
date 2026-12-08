@@ -248,6 +248,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-07-20261207-0500/report.md",
         "biggest": "DOJ defends routing TikTok's $300M settlement payment to the President's D.C. projects fund on Sun Dec 6 \u2014 plus AG Blanche's Sunday statements that DOJ has no evidence Nvidia or Jensen Huang committed a crime, the confirmed expiry of the Isaias emergency and DBPR contractor relief on Sat Dec 5 (Sharma-direct: registered-contractor territory relief ended, permit carve-out preserved), the CFTC event-contracts rule confirmed from the CFTC's Dec 4 release with Judge Shelby's Dec 4 TRO denial, and FDACS's Dec 4 hemp stop-sale notice for Dec 11.",
     },
+    {
+        "date": "2026-12-08",
+        "weekday": "Tuesday",
+        "label": "Tuesday, December 8, 2026",
+        "window": "Mon Dec 7 \u2013 Tue Dec 8, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-08-20261208-0500/report.md",
+        "biggest": "DOJ unseals a $730M ACA enrollment-fraud indictment (31 charged, Florida property and licence-reciprocity nexus) on Mon Dec 7 \u2014 plus the Supreme Court denying both GEO Group petitions so the $23.2M Tacoma detainee minimum-wage judgment stands, the IPEC v. Ferguson standing argument, the Uncle Nearest SDNY indictment and SEC case, the Clase pitch-rigging verdict, and UPDATE: EO 26-260 (signed Dec 4, posted Dec 7) extends the Isaias emergency to Feb 2, 2027, with the DBPR-orders question flagged open.",
+    },
 ]
 
 
