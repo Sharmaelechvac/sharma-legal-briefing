@@ -256,6 +256,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-08-20261208-0500/report.md",
         "biggest": "DOJ unseals a $730M ACA enrollment-fraud indictment (31 charged, Florida property and licence-reciprocity nexus) on Mon Dec 7 \u2014 plus the Supreme Court denying both GEO Group petitions so the $23.2M Tacoma detainee minimum-wage judgment stands, the IPEC v. Ferguson standing argument, the Uncle Nearest SDNY indictment and SEC case, the Clase pitch-rigging verdict, and UPDATE: EO 26-260 (signed Dec 4, posted Dec 7) extends the Isaias emergency to Feb 2, 2027, with the DBPR-orders question flagged open.",
     },
+    {
+        "date": "2026-12-09",
+        "weekday": "Wednesday",
+        "label": "Wednesday, December 9, 2026",
+        "window": "Tue Dec 8 \u2013 Wed Dec 9, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-09-20261209-0500/report.md",
+        "biggest": "The Ninth Circuit rules on Tue Dec 8 that DHS had no power to cancel the Venezuelan TPS extension \u2014 the termination falls with it, the designation auto-extended to about Apr 2, 2027, and everything turns on whether the Supreme Court intervenes before the panel's stay lapses Dec 15 \u2014 plus the RNC v. Mi Familia Vota citizenship argument, the $2.5B Megaspeed/Nvidia superseding indictment, DOJ's Washington mask/sanctuary suit and Nashville contracting finding, the $11M Thatcher plea (with a DeLand count), the DOL 401(k) safe-harbour rule, and the SEC's 26-defendant cross-border sweep.",
+    },
 ]
 
 
