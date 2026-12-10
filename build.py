@@ -264,6 +264,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-09-20261209-0500/report.md",
         "biggest": "The Ninth Circuit rules on Tue Dec 8 that DHS had no power to cancel the Venezuelan TPS extension \u2014 the termination falls with it, the designation auto-extended to about Apr 2, 2027, and everything turns on whether the Supreme Court intervenes before the panel's stay lapses Dec 15 \u2014 plus the RNC v. Mi Familia Vota citizenship argument, the $2.5B Megaspeed/Nvidia superseding indictment, DOJ's Washington mask/sanctuary suit and Nashville contracting finding, the $11M Thatcher plea (with a DeLand count), the DOL 401(k) safe-harbour rule, and the SEC's 26-defendant cross-border sweep.",
     },
+    {
+        "date": "2026-12-10",
+        "weekday": "Thursday",
+        "label": "Thursday, December 10, 2026",
+        "window": "Wed Dec 9 \u2013 Thu Dec 10, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-10-20261210-0500/report.md",
+        "biggest": "The Supreme Court rules 9\u20130 on Wed Dec 9 in Salazar v. Paramount Global that anyone who subscribes to ANY good or service from a video provider is a VPPA \u201cconsumer\u201d \u2014 the term's first merits opinion \u2014 plus the DHS v. D.V.D. third-country deportation argument, AG Uthmeier's Operation Fugazi (35 arrests, Osceola), the $249M Miss America jury verdict in West Palm Beach, the DOJ succession order and six bill signings, SBA's first race-neutral 8(a) approval, IRS Notice 2026-72 on employer meals, and the SEC/SDNY charges against a Miami fund manager.",
+    },
 ]
 
 
