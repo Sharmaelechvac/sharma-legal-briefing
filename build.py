@@ -272,6 +272,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-10-20261210-0500/report.md",
         "biggest": "The Supreme Court rules 9\u20130 on Wed Dec 9 in Salazar v. Paramount Global that anyone who subscribes to ANY good or service from a video provider is a VPPA \u201cconsumer\u201d \u2014 the term's first merits opinion \u2014 plus the DHS v. D.V.D. third-country deportation argument, AG Uthmeier's Operation Fugazi (35 arrests, Osceola), the $249M Miss America jury verdict in West Palm Beach, the DOJ succession order and six bill signings, SBA's first race-neutral 8(a) approval, IRS Notice 2026-72 on employer meals, and the SEC/SDNY charges against a Miami fund manager.",
     },
+    {
+        "date": "2026-12-11",
+        "weekday": "Friday",
+        "label": "Friday, December 11, 2026",
+        "window": "Thu Dec 10 \u2013 Fri Dec 11, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-11-20261211-0500/report.md",
+        "biggest": "The Supreme Court denies a stay on Thu Dec 10 and Florida executes Willie Seth Crain Jr., 80, at 6:12 PM \u2014 the record 22nd Florida execution of 2026 \u2014 plus the National Compact to Defeat Violent Crime executive order, two Florida Supreme Court orders (bar accreditation after the ABA derecognition; 24 new judgeships citing generative AI), the DOL prevailing-wage final rule, and the federal hemp limits taking effect Dec 11 with FDACS stop-sale enforcement.",
+    },
 ]
 
 
