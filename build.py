@@ -280,6 +280,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-11-20261211-0500/report.md",
         "biggest": "The Supreme Court denies a stay on Thu Dec 10 and Florida executes Willie Seth Crain Jr., 80, at 6:12 PM \u2014 the record 22nd Florida execution of 2026 \u2014 plus the National Compact to Defeat Violent Crime executive order, two Florida Supreme Court orders (bar accreditation after the ABA derecognition; 24 new judgeships citing generative AI), the DOL prevailing-wage final rule, and the federal hemp limits taking effect Dec 11 with FDACS stop-sale enforcement.",
     },
+    {
+        "date": "2026-12-12",
+        "weekday": "Saturday",
+        "label": "Saturday, December 12, 2026",
+        "window": "Fri Dec 11 \u2013 Sat Dec 12, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-12-20261212-0500/report.md",
+        "biggest": "Justice Kagan issues an administrative stay on Fri Dec 11 in Mullin v. National TPS Alliance, No. 26A841, pausing the Ninth Circuit's ruling that would have restored Venezuelan TPS on Dec 15 \u2014 nothing changes Dec 15, response due noon ET Fri Dec 18 \u2014 plus the HUD mixed-status rule blocked, NSPM-19 cybersecurity memorandum, the Eleventh Circuit's Pons-Puig EB-1A ruling, Florida's juvenile speedy-trial amendments (Dec 10), the DOL prevailing-wage rule published at 91 FR 82032, and the IRS Voluntary Disclosure Program revamp.",
+    },
 ]
 
 
@@ -291,6 +299,14 @@ EDITIONS = [
 # added — never a stock substitute, never a publication logo/seal or a generic
 # site fallback graphic. Credit always names the source publication.
 IMAGES = {
+    "2026-12-12": {
+        "lead": {
+            "file": "2026-12-12-lead.jpg",
+            "caption": "The U.S. Supreme Court in Washington \u2014 Justice Elena Kagan on Fri Dec 11 issued an administrative stay pausing the ruling that would have restored Venezuelan TPS on Dec 15 (\u00a71.1).",
+            "credit": "Photo: U.S. Department of Agriculture via Wikimedia Commons (public domain) \u2014 from the Immigration Analytics report cited at \u00a71.1",
+            "alt": "The west front of the U.S. Supreme Court Building, from the Immigration Analytics report on the Venezuelan TPS administrative stay",
+        },
+    },
     "2026-11-27": {
         "lead": {
             "file": "2026-11-27-lead.jpg",
