@@ -288,6 +288,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-12-20261212-0500/report.md",
         "biggest": "Justice Kagan issues an administrative stay on Fri Dec 11 in Mullin v. National TPS Alliance, No. 26A841, pausing the Ninth Circuit's ruling that would have restored Venezuelan TPS on Dec 15 \u2014 nothing changes Dec 15, response due noon ET Fri Dec 18 \u2014 plus the HUD mixed-status rule blocked, NSPM-19 cybersecurity memorandum, the Eleventh Circuit's Pons-Puig EB-1A ruling, Florida's juvenile speedy-trial amendments (Dec 10), the DOL prevailing-wage rule published at 91 FR 82032, and the IRS Voluntary Disclosure Program revamp.",
     },
+    {
+        "date": "2026-12-13",
+        "weekday": "Sunday",
+        "label": "Sunday, December 13, 2026",
+        "window": "Sat Dec 12 – Sun Dec 13, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-13-20261213-0500/report.md",
+        "biggest": "A thin Saturday: the President signs H.R. 1520 into law on Sat Dec 12 — a shutdown is averted and most of the federal government is funded through Mar 19, 2027 — plus Judge Reyes's East Potomac preliminary injunction ordering the Park Service to operate the course, the D.C. Circuit's Kelly ruling (Fri Dec 11) confirming yesterday's unverified item, the EEOC reporting-rescission rule published at 91 FR 81958, and the H-2B supplemental-cap rule at 91 FR 82100.",
+    },
 ]
 
 
