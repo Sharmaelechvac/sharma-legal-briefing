@@ -296,6 +296,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-13-20261213-0500/report.md",
         "biggest": "A thin Saturday: the President signs H.R. 1520 into law on Sat Dec 12 — a shutdown is averted and most of the federal government is funded through Mar 19, 2027 — plus Judge Reyes's East Potomac preliminary injunction ordering the Park Service to operate the course, the D.C. Circuit's Kelly ruling (Fri Dec 11) confirming yesterday's unverified item, the EEOC reporting-rescission rule published at 91 FR 81958, and the H-2B supplemental-cap rule at 91 FR 82100.",
     },
+    {
+        "date": "2026-12-14",
+        "weekday": "Monday",
+        "label": "Monday, December 14, 2026",
+        "window": "Sun Dec 13 – Mon Dec 14, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-14-20261214-0500/report.md",
+        "biggest": "A thin Sunday: UPDATE — Judge Reyes orders East Potomac reopened by Thu Jan 15, 2027, with a joint operating plan due Wed Dec 23, 2026 (details reported Sun Dec 13) — plus the Tsarnaev juror-bias ruling and the Ninth Circuit's Nexstar/Tegna hold-separate affirmance (both Fri Dec 11), AG Uthmeier's PortMiami examination, and a Chapter 11 filing dated Dec 13.",
+    },
 ]
 
 
@@ -307,6 +315,14 @@ EDITIONS = [
 # added — never a stock substitute, never a publication logo/seal or a generic
 # site fallback graphic. Credit always names the source publication.
 IMAGES = {
+    "2026-12-14": {
+        "lead": {
+            "file": "2026-12-14-lead.jpg",
+            "caption": "East Potomac Golf Links in Washington, D.C. — Judge Reyes has ordered the course reopened by Jan 15, 2027, with a joint operating plan due Dec 23, 2026 (§1.1).",
+            "credit": "Photo: Getty Images — from the GOLF.com report cited at §1.1",
+            "alt": "A golfer plays at East Potomac Golf Links, from the GOLF.com report on the reopening order",
+        },
+    },
     "2026-12-12": {
         "lead": {
             "file": "2026-12-12-lead.jpg",
