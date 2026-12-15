@@ -304,6 +304,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-14-20261214-0500/report.md",
         "biggest": "A thin Sunday: UPDATE — Judge Reyes orders East Potomac reopened by Thu Jan 15, 2027, with a joint operating plan due Wed Dec 23, 2026 (details reported Sun Dec 13) — plus the Tsarnaev juror-bias ruling and the Ninth Circuit's Nexstar/Tegna hold-separate affirmance (both Fri Dec 11), AG Uthmeier's PortMiami examination, and a Chapter 11 filing dated Dec 13.",
     },
+    {
+        "date": "2026-12-15",
+        "weekday": "Tuesday",
+        "label": "Tuesday, December 15, 2026",
+        "window": "Mon Dec 14 – Tue Dec 15, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-15-20261215-0500/report.md",
+        "biggest": "The Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws — the Fifth Circuit rulings stand (Nathan, No. 26-257; Brumley, No. 25-1360; Dier, No. 26-256), with no grants and no merits opinion — plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and 24-state CFTC suit, Florida EO 26-262 (G20), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling.",
+    },
 ]
 
 
