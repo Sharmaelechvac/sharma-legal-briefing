@@ -312,6 +312,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-15-20261215-0500/report.md",
         "biggest": "The Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws — the Fifth Circuit rulings stand (Nathan, No. 26-257; Brumley, No. 25-1360; Dier, No. 26-256), with no grants and no merits opinion — plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and 24-state CFTC suit, Florida EO 26-262 (G20), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling.",
     },
+    {
+        "date": "2026-12-16",
+        "weekday": "Wednesday",
+        "label": "Wednesday, December 16, 2026",
+        "window": "Tue Dec 15 – Wed Dec 16, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-16-20261216-0500/report.md",
+        "biggest": "Brightspeed files Chapter 11 on Tue Dec 15 — the Apollo-backed fiber builder (S.D. Tex., lead case No. 26-90841) entered with an RSA backed by holders of 83% of its first-lien first-out debt committing $2.5 billion in DIP financing to finish its fiber buildout, and Judge Pérez approved the first $600 million draw the same day (final DIP hearing Jan 11) — plus Minnesota's second-degree murder charge against Border Patrol agent Ochoa in the Pretti killing, the Supreme Court's 26A458 emergency denial, the House's 212–216 NDAA rule rejection and pulled FISA vote, Florida EO 26-263 and the Cabinet's 287(g) repayment warning, the FTC's $100M FleetCor/Corpay fuel-card order, and Caesarstone's silica Chapter 11 announced at 2:44 AM ET Dec 16.",
+    },
 ]
 
 
