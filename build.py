@@ -320,6 +320,14 @@ EDITIONS = [
         "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-16-20261216-0500/report.md",
         "biggest": "Brightspeed files Chapter 11 on Tue Dec 15 — the Apollo-backed fiber builder (S.D. Tex., lead case No. 26-90841) entered with an RSA backed by holders of 83% of its first-lien first-out debt committing $2.5 billion in DIP financing to finish its fiber buildout, and Judge Pérez approved the first $600 million draw the same day (final DIP hearing Jan 11) — plus Minnesota's second-degree murder charge against Border Patrol agent Ochoa in the Pretti killing, the Supreme Court's 26A458 emergency denial, the House's 212–216 NDAA rule rejection and pulled FISA vote, Florida EO 26-263 and the Cabinet's 287(g) repayment warning, the FTC's $100M FleetCor/Corpay fuel-card order, and Caesarstone's silica Chapter 11 announced at 2:44 AM ET Dec 16.",
     },
+    {
+        "date": "2026-12-17",
+        "weekday": "Thursday",
+        "label": "Thursday, December 17, 2026",
+        "window": "Wed Dec 16 – Thu Dec 17, 2026 (core)",
+        "src": "~/workspace/research_notes/sharma-legal-news-briefing-2026-12-17-20261217-0500/report.md",
+        "biggest": "Optimum Communications enters a prepackaged Chapter 11 on Wed Dec 16 — the RSA, backed by holders of more than two-thirds of CSC Holdings' ~$22B of funded debt, cuts total funded debt from ~$25.3B to ~$7.4B (a $17.9B reduction) with confirmation expected in late January 2027 and operations continuing outside the filings — plus the FTC's record $1 billion COPPA settlement with Google over Gemini defaults for under-13s, the Supreme Court's vacatur of the Alabama congressional-map rulings and its grant of United States v. Carroll, the House's split night (FISA §702 extension passes 333–88, the FY2027 NDAA fails 205–216, the ROTOR Act goes to the President), four states' suit against the major AI developers, the Character.AI sale approval, Miami-Dade's veto of the MIA no-bid jet-terminal deal, DHS's termination of TPS for Sudan, and the Eleventh Circuit's Amazon/NLRB captive-audience ruling.",
+    },
 ]
 
 
